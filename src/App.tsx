@@ -15,17 +15,22 @@ const FEATURES = [
 
 const App = () => {
   return (
-    <section className="bg-primay flex text-black">
-      <div className="w-full py-10">
-        <div className="mx-auto flex max-w-lg flex-col justify-center">
+    <section className="bg-primay flex min-h-screen flex-col text-black lg:flex-row">
+      {/* Logo  */}
+      <div className="container flex h-30 items-center lg:hidden">
+        <img src={Logo} alt="Logo" />
+      </div>
+
+      <div className="order-2 container w-full py-10 lg:order-1 min-[100rem]:min-h-full">
+        <div className="flex flex-col justify-center lg:mx-auto lg:max-w-lg min-[100rem]:h-full">
           {/* Logo  */}
-          <div>
+          <div className="hidden lg:block">
             <img src={Logo} alt="Logo" className="mb-35" />
           </div>
 
           {/* Contents */}
-          <div className="space-y-5 text-xl font-medium text-neutral-600">
-            <h1 className="text-6xl font-bold text-black">
+          <div className="space-y-5 text-lg font-medium text-neutral-600 sm:text-xl min-[100rem]:my-auto">
+            <h1 className="text-4xl font-bold text-black sm:text-5xl md:text-6xl">
               Explore the best camps on Earth.
             </h1>
             <p>
@@ -57,7 +62,7 @@ const App = () => {
             {/* Partners  */}
             <div className="mt-10 space-y-4">
               <p>Partnered with:</p>
-              <div className="flex items-center gap-5">
+              <div className="flex flex-wrap items-center gap-5">
                 <img src={Airbnb} alt="Airbnb logo" />
                 <img src={Booking} alt="Booking logo" />
                 <img src={PlumGuide} alt="Plum Guide logo" />
@@ -67,11 +72,21 @@ const App = () => {
         </div>
       </div>
 
-      {/* Image  */}
+      {/* Image Desktop*/}
       <img
-        className=""
+        className="order-1 hidden bg-center object-cover lg:inline-block lg:h-auto lg:w-[50vw] xl:w-auto min-[100rem]:w-screen"
         src={HeroImage}
-        srcSet={`${HeroImageSmall} 600w, ${HeroImage} 1200w`}
+        // srcSet={`${HeroImageSmall} 1000w, ${HeroImage} 1200w`}
+        sizes="(max-width: 600px) 600px, 1200px"
+        alt="Hero Image"
+        loading="eager"
+      />
+
+      {/* Image Tab Mobile  */}
+      <img
+        className="order-1 bg-center object-cover lg:hidden lg:h-auto lg:w-[50vw] xl:w-auto"
+        src={HeroImageSmall}
+        // srcSet={`${HeroImageSmall} 1000w, ${HeroImage} 1200w`}
         sizes="(max-width: 600px) 600px, 1200px"
         alt="Hero Image"
         loading="eager"
