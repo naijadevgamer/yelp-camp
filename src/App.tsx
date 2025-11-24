@@ -1,6 +1,8 @@
 import Acknowledgement from "./components/layout/Acknowledgement";
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
+import FormItem from "./components/form/FormItem";
+import Button from "./components/Button";
 
 const App = () => {
   return (
@@ -12,7 +14,18 @@ const App = () => {
       <Header />
 
       {/* Main */}
-      <form>Form heading</form>
+
+      <main className="container my-12 text-xl font-medium">
+        <div className="mx-auto max-w-xl">
+          <h2 className="custom-form-head">Add new campground</h2>
+          <form className="space-y-6">
+            <FormItem />
+            <FormItem />
+            <FormItem />
+            <Button className="w-full">Add Campground</Button>
+          </form>
+        </div>
+      </main>
 
       {/* Footer */}
       <div className="mt-auto"></div>

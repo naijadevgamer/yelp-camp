@@ -35,6 +35,10 @@
   @apply ring-muted-foreground rounded-md ring;
 }
 
+@utility custom-form-head {
+  @apply mb-8 text-4xl font-bold text-black;
+}
+
 button {
   @apply cursor-pointer;
 }
