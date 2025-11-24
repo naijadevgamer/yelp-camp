@@ -12,7 +12,7 @@ export default function Button({ children, onClick, className }: ButtonProps) {
     <button
       onClick={onClick}
       className={cn(
-        "cursor-pointer rounded bg-black px-10 py-4 text-lg font-medium text-white ring-2 ring-black transition hover:bg-white hover:text-black hover:ring-black",
+        "cursor-pointer rounded bg-black px-10 py-4 text-lg font-medium text-white ring-1 ring-black transition hover:bg-white hover:text-black hover:ring-black",
         className,
       )}
     >

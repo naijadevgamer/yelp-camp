@@ -6,24 +6,35 @@
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  /* color: white; */
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+  @apply text-neutral-600;
+
   /* vars */
   --primary: #f9f6f1;
+  --secondary: #f7f7f7;
   --muted-foreground: #b3b3b3;
 }
 
 @theme inline {
   --color-primay: var(--primary);
+  --color-secondary: var(--secondary);
   --color-muted-foreground: var(--muted-foreground);
 }
 
 @utility container {
-  @apply mx-auto w-full px-4 sm:max-w-2xl sm:px-6 md:max-w-4xl lg:max-w-6xl lg:px-8 xl:max-w-7xl 2xl:max-w-[1440px];
+  @apply mx-auto w-full px-4 sm:max-w-2xl sm:px-6 md:max-w-4xl lg:max-w-6xl lg:px-8 xl:max-w-7xl min-[100rem]:max-w-[1440px];
+}
+
+@utility custom-ring {
+  @apply ring-muted-foreground rounded-md ring;
+}
+
+button {
+  @apply cursor-pointer;
 }
