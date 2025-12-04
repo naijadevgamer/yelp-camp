@@ -1,28 +1,70 @@
-// const renderInput = ({ type }: { type: string }) => {
-//   switch (type) {
-//     case "text":
-//       <input type="text" name={} id={} />;
-//       break;
-//    case "textArea"
-//     default:
-//       break;
-//   }
-// };
+import type { ReactNode } from "react";
+import { cn } from "../../libs/utils";
+import type { ClassNameValue } from "tailwind-merge";
 
-const FormItem = () => {
+interface InputProps {
+  inputType?: "text" | "textArea" | "password";
+  error: boolean;
+  className?: ClassNameValue;
+  name: string;
+}
+
+const RenderInput = ({
+  error,
+  inputType,
+  className,
+  name,
+}: InputProps): ReactNode => {
+  switch (inputType) {
+    case "text":
+      return (
+        <input
+          type="text"
+          id={name}
+          className={cn(error && "ring ring-red-500", className)}
+          name={name}
+        />
+      );
+
+    case "textArea":
+      return (
+        <textarea
+          id={"campground-name"}
+          className={cn("h-50", error && "ring ring-red-500", className)}
+        />
+      );
+
+    default:
+      break;
+  }
+};
+
+const FormItem = ({
+  inputType = "text",
+  label,
+  error = false,
+  name,
+}: {
+  inputType?: "text" | "textArea" | "password";
+  label: String;
+  error: boolean;
+  name: string;
+}) => {
   return (
     <div className="">
       <div className="space-y-4">
-        <label htmlFor={"campground-name"} className="block">
-          Campground Name
+        <label htmlFor={name} className="block">
+          {label}
         </label>
-        <input
-          type=""
-          id={"campground-name"}
-          className="bg-secondary w-full rounded px-6 py-4 ring ring-red-500 outline-none"
+        <RenderInput
+          error={error}
+          inputType={inputType}
+          name={name}
+          className="bg-secondary w-full rounded px-6 py-4 text-[#BBBBBB] outline-none"
         />
       </div>
-      <span className="hidden text-sm text-red-500">Possible error</span>
+
+      {error && <span className="text-sm text-red-500">Possible error</span>}
     </div>
   );
 };

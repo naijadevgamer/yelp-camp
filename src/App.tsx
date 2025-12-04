@@ -19,9 +19,20 @@ const App = () => {
         <div className="mx-auto max-w-xl">
           <h2 className="custom-form-head">Add new campground</h2>
           <form className="space-y-6">
-            <FormItem />
-            <FormItem />
-            <FormItem />
+            <FormItem
+              label={"Campground Name"}
+              error={false}
+              name="campground-name"
+            />
+            <FormItem label={"Price"} error={false} name="price" />
+            <FormItem label={"Image"} error={false} name="image" />
+            <FormItem
+              label={"Description"}
+              inputType="textArea"
+              error={false}
+              name="description"
+            />
+
             <Button className="w-full">Add Campground</Button>
           </form>
         </div>
