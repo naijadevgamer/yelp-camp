@@ -18,7 +18,7 @@
   /* vars */
   --primary: #f9f6f1;
   --secondary: #f7f7f7;
-  --muted-foreground: #b3b3b3;
+  --muted-foreground: #bbbbbb;
 }
 
 @theme inline {

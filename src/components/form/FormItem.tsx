@@ -60,7 +60,7 @@ const FormItem = ({
           error={error}
           inputType={inputType}
           name={name}
-          className="bg-secondary w-full rounded px-6 py-4 text-[#BBBBBB] outline-none"
+          className="bg-secondary text-muted-foreground w-full rounded px-6 py-4 outline-none"
         />
       </div>
 

@@ -3,6 +3,10 @@ import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
 import FormItem from "./components/form/FormItem";
 import Button from "./components/Button";
+import AddNewCampground from "./pages/AddNewCamp";
+import AddNewComment from "./pages/AddNewComment";
+import SignIn from "./pages/SignIn";
+import SignUp from "./pages/SignUp";
 
 const App = () => {
   return (
@@ -14,29 +18,10 @@ const App = () => {
       <Header />
 
       {/* Main */}
-
-      <main className="container my-12 text-xl font-medium">
-        <div className="mx-auto max-w-xl">
-          <h2 className="custom-form-head">Add new campground</h2>
-          <form className="space-y-6">
-            <FormItem
-              label={"Campground Name"}
-              error={false}
-              name="campground-name"
-            />
-            <FormItem label={"Price"} error={false} name="price" />
-            <FormItem label={"Image"} error={false} name="image" />
-            <FormItem
-              label={"Description"}
-              inputType="textArea"
-              error={false}
-              name="description"
-            />
-
-            <Button className="w-full">Add Campground</Button>
-          </form>
-        </div>
-      </main>
+      {/* <AddNewCampground /> */}
+      <AddNewComment />
+      <SignIn />
+      <SignUp />
 
       {/* Footer */}
       <div className="mt-auto"></div>

@@ -4,10 +4,10 @@ import HamburgerMenuIcon from "../../Assets/Hamburger Menu.svg";
 import Button from "../Button";
 
 const Header = () => {
-  const [isloggedIn] = useState(false);
+  const [isloggedIn] = useState(true);
 
   return (
-    <header className="container flex h-30 items-center justify-between text-lg font-bold">
+    <header className="container flex h-30 items-center justify-between text-lg font-medium">
       {/* Logo  */}
       <div className="flex items-center gap-10">
         <img src={Logo} alt="Logo" />
@@ -19,8 +19,10 @@ const Header = () => {
       <div className="hidden items-center gap-10 lg:flex">
         {isloggedIn ? (
           <>
-            <p>John doe</p>
-            <button className="text-muted-foreground transition hover:text-neutral-600">
+            <button className="hover:text-muted-foreground font-bold">
+              John doe
+            </button>
+            <button className="hover:text-muted-foreground transition">
               Logout
             </button>
           </>
