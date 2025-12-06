@@ -4,7 +4,7 @@ import SearchIcon from "../../Assets/Search Icon.svg";
 const Dashboard = () => {
   return (
     <section className="container">
-      <div className="bg-primay w-full space-y-4 rounded-xs px-6 py-15 sm:px-10 sm:py-20">
+      <div className="bg-primary w-full space-y-4 rounded-xs px-6 py-15 sm:px-10 sm:py-20">
         <div className="max-w-md space-y-2">
           <h2 className="text-4xl font-bold text-black">
             Welcome to YelpCamp!

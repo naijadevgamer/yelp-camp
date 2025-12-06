@@ -1,10 +1,10 @@
-import Logo from "./Assets/Logo.svg";
-import HeroImage from "./Assets/Hero Image.jpg";
-import HeroImageSmall from "./Assets/Hero Image (Tablet and Mobile).jpg";
-import Checkmark from "./Assets/Checkmark.svg";
-import Airbnb from "./Assets/airbnb.svg";
-import Booking from "./Assets/booking.svg";
-import PlumGuide from "./Assets/Plum Guide.svg";
+import Logo from "../Assets/Logo.svg";
+import HeroImage from "../Assets/Hero Image.jpg";
+import HeroImageSmall from "../Assets/Hero Image (Tablet and Mobile).jpg";
+import Checkmark from "../Assets/Checkmark.svg";
+import Airbnb from "../Assets/airbnb.svg";
+import Booking from "../Assets/booking.svg";
+import PlumGuide from "../Assets/Plum Guide.svg";
 import Button from "../components/Button";
 
 const FEATURES = [
@@ -13,17 +13,18 @@ const FEATURES = [
   "See locations for all camps.",
 ];
 
-const App = () => {
+const LandingPage = () => {
   return (
-    <section className="bg-primay flex min-h-screen flex-col text-black lg:flex-row">
-      {/* Logo  */}
+    <section className="bg-primary flex min-h-screen flex-col text-black lg:flex-row">
+      {/* Header for Tab Mobile  */}
       <div className="container flex h-30 items-center lg:hidden">
         <img src={Logo} alt="Logo" />
       </div>
 
-      <div className="order-2 container w-full py-10 lg:order-1 min-[100rem]:min-h-full">
-        <div className="flex flex-col justify-center lg:mx-auto lg:max-w-lg min-[100rem]:h-full">
-          {/* Logo  */}
+      {/* Left Side Destop/Top Tab Mobile  */}
+      <div className="order-2 container w-full py-12 lg:order-1 min-[100rem]:min-h-full">
+        <div className="flex flex-col justify-center lg:mx-auto lg:max-w-xl min-[100rem]:h-full">
+          {/* Header for big screen  */}
           <div className="hidden lg:block">
             <img src={Logo} alt="Logo" className="mb-35" />
           </div>
@@ -72,9 +73,9 @@ const App = () => {
         </div>
       </div>
 
-      {/* Image Desktop*/}
+      {/* Right side Image Desktop*/}
       <img
-        className="order-1 hidden bg-center object-cover lg:inline-block lg:h-auto lg:w-[50vw] xl:w-auto min-[100rem]:w-screen"
+        className="order-1 hidden bg-center object-cover lg:inline-block lg:h-auto lg:w-[50vw] xl:w-auto min-[100rem]:w-full"
         src={HeroImage}
         // srcSet={`${HeroImageSmall} 1000w, ${HeroImage} 1200w`}
         sizes="(max-width: 600px) 600px, 1200px"
@@ -82,7 +83,7 @@ const App = () => {
         loading="eager"
       />
 
-      {/* Image Tab Mobile  */}
+      {/*  Top Image Tab Mobile  */}
       <img
         className="order-1 bg-center object-cover lg:hidden lg:h-auto lg:w-[50vw] xl:w-auto"
         src={HeroImageSmall}
@@ -95,4 +96,4 @@ const App = () => {
   );
 };
 
-export default App;
+export default LandingPage;

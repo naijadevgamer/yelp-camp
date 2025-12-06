@@ -13,7 +13,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  @apply text-neutral-600;
+  @apply text-neutral-500;
 
   /* vars */
   --primary: #f9f6f1;
@@ -22,7 +22,7 @@
 }
 
 @theme inline {
-  --color-primay: var(--primary);
+  --color-primary: var(--primary);
   --color-secondary: var(--secondary);
   --color-muted-foreground: var(--muted-foreground);
 }

@@ -38,7 +38,7 @@ const Header = () => {
       </div>
 
       {/* Mobile Nav  */}
-      <button className="bg-primay block cursor-pointer p-2.5 hover:animate-pulse lg:hidden">
+      <button className="bg-primary block cursor-pointer p-2.5 hover:animate-pulse lg:hidden">
         <img src={HamburgerMenuIcon} alt="Hamburger Menu Icon" />
       </button>
     </header>

@@ -51,7 +51,7 @@ const FormItem = ({
   name: string;
 }) => {
   return (
-    <div className="">
+    <div className="text-lg font-medium sm:text-xl">
       <div className="space-y-4">
         <label htmlFor={name} className="block">
           {label}
